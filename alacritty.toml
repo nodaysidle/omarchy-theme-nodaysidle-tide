@@ -1,0 +1,33 @@
+# nodaysidle Tide — Alacritty
+[colors.primary]
+background = "#07100F"
+foreground = "#DCE7E4"
+bright_foreground = "#FFFFFF"
+
+[colors.cursor]
+text = "#07100F"
+cursor = "#7FD8C4"
+
+[colors.selection]
+text = "#EAF5F2"
+background = "#0F2A26"
+
+[colors.normal]
+black = "#06100E"
+red = "#E88F86"
+green = "#7FD8C4"
+yellow = "#E8C88F"
+blue = "#8FA6C9"
+magenta = "#E6A399"
+cyan = "#8FD9E0"
+white = "#DCE7E4"
+
+[colors.bright]
+black = "#1C3A35"
+red = "#F2A79F"
+green = "#A0E8D6"
+yellow = "#F2DCA8"
+blue = "#A8BCD9"
+magenta = "#F2BDB4"
+cyan = "#AEE8EC"
+white = "#FFFFFF"

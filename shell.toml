@@ -1,0 +1,90 @@
+# Omarchy Shell Surfaces — nodaysidle Tide
+# Translucent water bar: rounded rim, dot workspaces, centred clock.
+
+[bar]
+background       = "#07100F"
+background-alpha = 0.82
+text             = "#9FBAB5"
+active           = "#7FD8C4"
+scale-with-font  = true
+size-horizontal  = 30
+size-vertical    = 32
+border-color     = "#1C3A35"
+border-width     = 1
+border-radius    = 12
+
+[hyprland]
+active-border            = "#7FD8C4"
+active-border-foreground = "#EAF5F2"
+
+[controls]
+normal-color        = "#5A7370"
+normal-fill-alpha   = 0.06
+normal-border       = "#1C3A35"
+normal-border-width = 1
+normal-border-alpha = 0.80
+normal-radius       = 10
+
+hover-cursor-color        = "#7FD8C4"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#7FD8C4"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.70
+hover-cursor-radius       = 10
+
+focus-color        = "#7FD8C4"
+focus-fill-alpha   = 0.14
+focus-border       = "#A0E8D6"
+focus-border-width = 1
+focus-border-alpha = 0.80
+focus-radius       = 10
+
+selected-color        = "#7FD8C4"
+selected-fill-alpha   = 0.18
+selected-border       = "#A0E8D6"
+selected-border-width = 1
+selected-border-alpha = 0.85
+selected-radius       = 10
+
+pressed-fill-alpha   = 0.28
+selection-fill-alpha = 0.38
+
+[font]
+base-size = 11
+
+[popups]
+background       = "#040A0A"
+background-alpha = 0.94
+text             = "#DCE7E4"
+border           = "#1C3A35"
+border-alpha     = 0.85
+radius           = 14
+
+[tooltip]
+background       = "#040A0A"
+background-alpha = 0.96
+text             = "#DCE7E4"
+border           = "#1C3A35"
+border-alpha     = 0.80
+radius           = 10
+
+[notifications]
+background       = "#040A0A"
+background-alpha = 0.94
+text             = "#DCE7E4"
+border           = "#1C3A35"
+border-alpha     = 0.85
+urgency-low      = "#5A7370"
+urgency-normal   = "#7FD8C4"
+urgency-critical = "#E6A399"
+
+[workspaces]
+style            = "dots"
+active-color     = "#7FD8C4"
+occupied-color   = "#4E8F86"
+empty-color      = "#1C3A35"
+
+[clock]
+format           = "%a %d %b  %H:%M"
+format-alt       = "%H:%M"
+monospace        = true

@@ -1,0 +1,24 @@
+/* nodaysidle Tide — GTK3 (soft water surfaces) */
+window.background, .view, listview, gridview, columnview, scrolledwindow, viewport {
+  background-color: rgba(7, 16, 15, 0.95);
+  background-image: none;
+  color: #DCE7E4;
+}
+headerbar, .titlebar {
+  background-color: rgba(4, 10, 10, 0.92);
+  border-bottom: 1px solid #1C3A35;
+  color: #DCE7E4;
+  box-shadow: none;
+}
+button { background-color: #0E1B1A; border: 1px solid #1C3A35; color: #DCE7E4; border-radius: 10px; }
+button:hover { border-color: #4E8F86; background-color: #13241F; }
+button:active, button:checked { background-color: #0F2A26; border-color: #7FD8C4; color: #A0E8D6; }
+entry, spinbutton, searchbar entry {
+  background-color: #040A0A; border: 1px solid #1C3A35; border-radius: 10px; color: #DCE7E4;
+}
+entry:focus, entry:focus-within { border-color: #7FD8C4; }
+selection, *:selected { background-color: #0F2A26; color: #EAF5F2; }
+link, *:link { color: #8FD9E0; }
+tooltip { background-color: #040A0A; color: #DCE7E4; border: 1px solid #1C3A35; border-radius: 10px; }
+scrollbar slider { background-color: #1C3A35; border-radius: 10px; }
+scrollbar slider:hover { background-color: #4E8F86; }

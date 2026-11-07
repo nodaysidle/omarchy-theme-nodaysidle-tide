@@ -1,0 +1,32 @@
+#!/bin/bash
+# nodaysidle Tide — Theme Uninstaller
+set -euo pipefail
+
+TARGET_DIR="$HOME/.config/omarchy/themes/nodaysidle-tide"
+HOOK_FILE="$HOME/.config/omarchy/hooks/theme-set.d/nodaysidle-tide"
+
+echo "=== Removing nodaysidle Tide Theme ==="
+
+if [[ -f "$HOOK_FILE" ]]; then
+  echo "Reverting hooks..."
+  bash "$HOOK_FILE" "none" || true
+  rm -f "$HOOK_FILE"
+  echo "✔ Removed hook: $HOOK_FILE"
+fi
+
+if [[ -d "$TARGET_DIR/plugins" ]]; then
+  for p in "$TARGET_DIR/plugins"/*; do
+    name="$(basename "$p")"
+    if [[ -L "$HOME/.config/omarchy/plugins/$name" ]]; then
+      rm -f "$HOME/.config/omarchy/plugins/$name"
+      echo "✔ Removed plugin link: $name"
+    fi
+  done
+fi
+
+if [[ -L "$TARGET_DIR" || -d "$TARGET_DIR" ]]; then
+  rm -rf "$TARGET_DIR"
+  echo "✔ Removed theme link/dir: $TARGET_DIR"
+fi
+
+echo "Done."

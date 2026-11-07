@@ -1,0 +1,35 @@
+# nodaysidle Tide — Master Palette (deep petrol, seafoam signal, rose counter-tone)
+mode = "dark"
+
+accent = "#7FD8C4"
+selection = "#0F2A26"
+selection_foreground = "#EAF5F2"
+muted = "#5A7370"
+
+background = "#07100F"
+dark_background = "#040A0A"
+darker_background = "#020605"
+lighter_background = "#0E1B1A"
+
+foreground = "#DCE7E4"
+dark_foreground = "#5A7370"
+light_foreground = "#EAF5F2"
+bright_foreground = "#FFFFFF"
+
+red = "#E88F86"
+yellow = "#E8C88F"
+orange = "#E8A98F"
+green = "#7FD8C4"
+cyan = "#8FD9E0"
+blue = "#8FA6C9"
+magenta = "#E6A399"
+brown = "#6E5F4F"
+
+bright_red = "#F2A79F"
+bright_yellow = "#F2DCA8"
+bright_green = "#A0E8D6"
+bright_cyan = "#AEE8EC"
+bright_blue = "#A8BCD9"
+bright_magenta = "#F2BDB4"
+bright_orange = "#F2C0A8"
+bright_brown = "#8A7A66"

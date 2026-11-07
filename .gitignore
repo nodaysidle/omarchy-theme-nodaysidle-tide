@@ -1,0 +1,14 @@
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Logs & Temp
+*.log
+tmp/
+.cache/
+__pycache__/
+*.py[cod]

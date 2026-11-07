@@ -1,0 +1,41 @@
+#!/bin/bash
+# nodaysidle Tide — installer
+set -euo pipefail
+
+THEME_SRC="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+TARGET_DIR="$HOME/.config/omarchy/themes/nodaysidle-tide"
+HOOK_DIR="$HOME/.config/omarchy/hooks/theme-set.d"
+
+mkdir -p "$HOME/.config/omarchy/themes"
+if [[ "$THEME_SRC" != "$TARGET_DIR" ]]; then
+  rm -rf "$TARGET_DIR"
+  ln -sfn "$THEME_SRC" "$TARGET_DIR"
+  echo "✔ Linked theme: $THEME_SRC -> $TARGET_DIR"
+fi
+
+mkdir -p "$HOME/.config/omarchy/plugins"
+if [[ -d "$THEME_SRC/plugins" ]]; then
+  for p in "$THEME_SRC/plugins"/*; do
+    [[ -d "$p" ]] || continue
+    ln -sfn "$p" "$HOME/.config/omarchy/plugins/$(basename "$p")"
+    echo "✔ Linked plugin: $(basename "$p")"
+  done
+fi
+
+mkdir -p "$HOOK_DIR"
+if [[ -d "$THEME_SRC/hooks" ]]; then
+  for hook in "$THEME_SRC/hooks"/*; do
+    if [[ -f "$hook" ]]; then
+      install -m 755 "$hook" "$HOOK_DIR/$(basename "$hook")"
+      echo "✔ Hook installed: $HOOK_DIR/$(basename "$hook")"
+    fi
+  done
+fi
+
+CURRENT="$(cat "${XDG_STATE_HOME:-$HOME/.local/state}/omarchy/current/theme.name" 2>/dev/null || echo '')"
+if [[ "$CURRENT" == "nodaysidle-tide" ]]; then
+  bash "$HOOK_DIR/nodaysidle-tide" "nodaysidle-tide"
+  echo "✔ Theme refreshed: nodaysidle-tide"
+else
+  echo "Ready! Activate anytime with: omarchy theme set nodaysidle-tide"
+fi
