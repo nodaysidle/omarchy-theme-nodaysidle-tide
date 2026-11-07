@@ -53,13 +53,14 @@ Anchored in deep water (`#07100F`) — a green-black that reads on OLED/IPS dark
 - Workspaces as calm dots (`style = "dots"`): active in Seafoam (`#7FD8C4`), occupied in Mid-water (`#4E8F86`), empty in Kelp (`#1C3A35`).
 - Centred clock in `#9FBAB5`.
 
-### 5. First-Class Ghostty Integration
-Pre-configured for **Ghostty** with:
+### 5. Ghostty & Herdr Cockpit Integration
+Configured exclusively for **Ghostty** and the **Herdr** agent workspace multiplexer:
 - Deep petrol background `#07100F`
 - Paper sea foreground `#DCE7E4`
 - Seafoam cursor `#7FD8C4`
 - Petrol selection `#0F2A26`
 - Exact 16-color ANSI terminal palette
+- Dedicated opaque window rules for `com.mitchellh.ghostty` and `^Herdr.*` (`opacity = "1.0 1.0"`) preserving razor-sharp text clarity while the frames handle squircle curvature and blur.
 
 ---
 

@@ -98,10 +98,9 @@ hl.animation({ leaf = "layersIn", enabled = true, speed = 3.0, bezier = "tideGli
 hl.animation({ leaf = "layersOut", enabled = true, speed = 2.0, bezier = "tideEbb", style = "fade" })
 hl.animation({ leaf = "workspaces", enabled = true, speed = 3.5, bezier = "tideGlide", style = "slidefade" })
 
--- Terminals stay fully opaque: blur belongs on the frames, not on text.
-o.window({ tag = "terminal" }, { tag = "-default-opacity", opacity = "1.0 1.0" })
-o.window({ tag = "default-opacity" }, { opacity = "1.0 1.0" })
+-- Ghostty & Herdr multiplexer stay fully opaque: blur belongs on the frames, not on text.
 o.window({ class = "com.mitchellh.ghostty" }, { opacity = "1.0 1.0" })
+o.window({ title = "^Herdr.*" }, { opacity = "1.0 1.0" })
 o.window({ tag = "chromium-based-browser" }, { opacity = "0.98 0.96" })
 o.window({ tag = "firefox-based-browser" }, { opacity = "0.98 0.96" })
 
