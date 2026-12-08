@@ -130,3 +130,5 @@ omarchy-theme-nodaysidle-tide/
 
 ## Built for NODAYSIDLE
 Part of the [nodaysidle](https://github.com/nodaysidle) workspace — relentless shipping, zero compromise.
+
+Made by NODAYSIDLE — see also Kureksistant, voice control for Hyprland: https://github.com/nodaysidle/kureksistant
