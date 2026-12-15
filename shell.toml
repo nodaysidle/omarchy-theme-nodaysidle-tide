@@ -88,3 +88,8 @@ empty-color      = "#1C3A35"
 format           = "%a %d %b  %H:%M"
 format-alt       = "%H:%M"
 monospace        = true
+
+[corgi]
+accent = "#7FD8C4"
+warm   = "#E8C88F"
+hot    = "#E88F86"

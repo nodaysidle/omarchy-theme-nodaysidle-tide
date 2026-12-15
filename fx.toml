@@ -1,0 +1,11 @@
+# Afterburn-inspired visual effects for omarchy-theme-nodaysidle-tide
+rotate_speed = 100
+glow_range = 18
+glow_power = 3
+glow_alpha = "48"
+dim = 0.1
+cursor_fx = "aurora"
+ember_style = "drift"
+ember_flare = "8FD9E0"
+ember_ember = "7FD8C4"
+ember_rust = "4A7C78"

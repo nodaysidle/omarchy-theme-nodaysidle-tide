@@ -93,7 +93,7 @@ hl.curve("tideEbb", { type = "bezier", points = { { 0.35, 0.0 }, { 1.0, 1.0 } } 
 -- Single slow rotation of the gradient frame per focus change.
 hl.animation({ leaf = "borderangle", enabled = true, speed = 8.0, bezier = "tideGlide", style = "once" })
 hl.animation({ leaf = "windowsIn", enabled = true, speed = 4.5, bezier = "tideGlide", style = "popin 94%" })
-hl.animation({ leaf = "windowsOut", enabled = true, speed = 3.5, bezier = "tideEbb", style = "fade" })
+hl.animation({ leaf = "windowsOut", enabled = true, speed = 3.5, bezier = "tideEbb", style = "popin 94%" })
 hl.animation({ leaf = "layersIn", enabled = true, speed = 3.0, bezier = "tideGlide", style = "fade" })
 hl.animation({ leaf = "layersOut", enabled = true, speed = 2.0, bezier = "tideEbb", style = "fade" })
 hl.animation({ leaf = "workspaces", enabled = true, speed = 3.5, bezier = "tideGlide", style = "slidefade" })
