@@ -20,7 +20,7 @@ active-border-foreground = "#EAF5F2"
 [controls]
 normal-color        = "#5A7370"
 normal-fill-alpha   = 0.06
-normal-border       = "#31665D"
+normal-border       = "#336A60"
 normal-border-width = 1
 normal-border-alpha = 1.0
 normal-radius       = 10
@@ -56,7 +56,7 @@ base-size = 11
 background       = "#040A0A"
 background-alpha = 0.94
 text             = "#DCE7E4"
-border           = "#31665D"
+border           = "#336A60"
 border-alpha     = 1.0
 radius           = 14
 
@@ -64,7 +64,7 @@ radius           = 14
 background       = "#040A0A"
 background-alpha = 0.96
 text             = "#DCE7E4"
-border           = "#31665D"
+border           = "#336A60"
 border-alpha     = 1.0
 radius           = 10
 
@@ -72,7 +72,7 @@ radius           = 10
 background       = "#040A0A"
 background-alpha = 0.94
 text             = "#DCE7E4"
-border           = "#31665D"
+border           = "#336A60"
 border-alpha     = 1.0
 urgency-low      = "#5A7370"
 urgency-normal   = "#7FD8C4"
