@@ -177,7 +177,7 @@ def make_bathymetric_contours():
   {contours_svg}
 
   <!-- Minimal coordinate stamp -->
-  <text x="140" y="1320" font-family="JetBrainsMono Nerd Font, monospace" font-size="14" fill="#5A7370" letter-spacing="3">TIDE // DECOMPRESSION // 44°12'N 12°40'E</text>
+  <text x="140" y="1320" font-family="JetBrainsMono Nerd Font, monospace" font-size="14" fill="#65817E" letter-spacing="3">TIDE // DECOMPRESSION // 44°12'N 12°40'E</text>
   <text x="140" y="1344" font-family="JetBrainsMono Nerd Font, monospace" font-size="12" fill="#1C3A35" letter-spacing="2">DEPTH RATING: 2000M — PALETTE: PETROL / SEAFOAM / ROSE</text>
 </svg>"""
     render_svg_to_png(svg, BG_DIR / "03-tide-bathymetric-contours.png")
@@ -245,7 +245,7 @@ def make_preview():
     <!-- Code / Spec text content -->
     <g transform="translate(36, 80)" font-family="JetBrainsMono Nerd Font, monospace" font-size="13" line-height="1.6">
       <text x="0" y="0" fill="#7FD8C4" font-weight="bold"># Architecture Specification — nodaysidle Tide</text>
-      <text x="0" y="32" fill="#5A7370">-- Deep-water decompression: soft 2px gradient frame, full squircle, cheap blur.</text>
+      <text x="0" y="32" fill="#65817E">-- Deep-water decompression: soft 2px gradient frame, full squircle, cheap blur.</text>
       
       <text x="0" y="74" fill="#8FD9E0">local</text>
       <text x="50" y="74" fill="#DCE7E4">active_border_color = {{</text>
@@ -256,7 +256,7 @@ def make_preview():
       <text x="48" y="194" fill="#E6A399">"rgba(E6A399D9)",  -- dusty rose counter-tone</text>
       <text x="48" y="218" fill="#7FD8C4">"rgba(7FD8C4E6)",  -- seafoam close</text>
       <text x="24" y="242" fill="#DCE7E4">}},</text>
-      <text x="24" y="266" fill="#5A7370">angle = 30,</text>
+      <text x="24" y="266" fill="#65817E">angle = 30,</text>
       <text x="0" y="290" fill="#DCE7E4">}}</text>
 
       <text x="0" y="340" fill="#E8C88F">hl.config({{</text>
@@ -269,7 +269,7 @@ def make_preview():
 
       <!-- Terminal Cursor (Seafoam) -->
       <rect x="0" y="520" width="9" height="18" fill="#7FD8C4" />
-      <text x="16" y="534" fill="#5A7370">Decompression mode active. Zero glare, pure focus.</text>
+      <text x="16" y="534" fill="#65817E">Decompression mode active. Zero glare, pure focus.</text>
     </g>
   </g>
 
@@ -277,7 +277,7 @@ def make_preview():
   <g transform="translate(1280, 150)" filter="url(#shadow)">
     <rect width="520" height="640" rx="20" fill="#07100F" stroke="#16302C" stroke-width="2" stroke-opacity="0.66" />
     <rect x="2" y="2" width="516" height="38" rx="18" fill="#040A0A" fill-opacity="0.7" />
-    <text x="24" y="25" font-family="JetBrainsMono Nerd Font, monospace" font-size="11" fill="#5A7370">Tide Palette Reference</text>
+    <text x="24" y="25" font-family="JetBrainsMono Nerd Font, monospace" font-size="11" fill="#65817E">Tide Palette Reference</text>
     
     <g transform="translate(28, 70)" font-family="JetBrainsMono Nerd Font, monospace" font-size="12">
       <rect x="0" y="0" width="20" height="20" rx="6" fill="#07100F" stroke="#1C3A35" />
@@ -290,7 +290,7 @@ def make_preview():
       <text x="32" y="85" fill="#E6A399">Dusty Rose #E6A399</text>
 
       <rect x="0" y="105" width="20" height="20" rx="6" fill="#1C3A35" />
-      <text x="32" y="120" fill="#5A7370">Kelp Line #1C3A35</text>
+      <text x="32" y="120" fill="#65817E">Kelp Line #1C3A35</text>
 
       <rect x="0" y="140" width="20" height="20" rx="6" fill="#DCE7E4" />
       <text x="32" y="155" fill="#DCE7E4">Paper Sea #DCE7E4</text>

@@ -26,7 +26,8 @@ Anchored in Deep Water (`#07100F`) — a petrol green-black, not blue-black and 
 | **Halide Sky** | `#8FD9E0` | Info signals, links, tertiary metrics |
 | **Sand** | `#E8C88F` | Warning alerts |
 | **Paper Sea** | `#DCE7E4` | Primary text (calibrated white matching background temperature) |
-| **Wet Stone** | `#5A7370` | Muted labels, secondary metadata, comments |
+| **Wet Stone** | `#5A7370` | Muted labels, secondary metadata |
+| **Wet Stone Dim** | `#65817E` | Code comments, dim text (AA 4.58:1) |
 
 ---
 
