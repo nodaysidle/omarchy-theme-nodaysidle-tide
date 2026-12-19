@@ -45,7 +45,7 @@ hl.config({
         inactive = "rgba(040A0ACC)",
       },
       text_color = "rgb(A0E8D6)",
-      text_color_inactive = "rgba(90, 115, 112, 0.75)",
+      text_color_inactive = "rgba(101, 129, 126, 0.75)",
       blur = true,
       gradient_rounding = 10,
     },
